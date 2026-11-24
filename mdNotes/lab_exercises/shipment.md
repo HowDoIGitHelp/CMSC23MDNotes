@@ -20,7 +20,7 @@ To solve this you decide to implement the factory method pattern. Right now ship
 
 In this new architecture, whenever there are new delivery methods a shipment could have, all you have to do is to create a realization of that delivery method. For example, the new delivery method is `ExpressDelivery` which delivers the next day but is twice as expensive. And instead of changing `Shipment` (violates Open/Closed Principle), you make an extension to `Shipment`. This extension is the specialization to shipment called `ExpressShipment` (a shipment that uses express delivery). In this specialization, you only need to override the factory method delivery, so that every instance of delivery construction creates `ExpressDelivery`. 
 
-The difference between `ExpressDelivery` and `Delivery` is that **`ExpressDelivery` has a delivery fee of 1000 and the estimated delivery date is one day after the processing date**.
+The difference between `ExpressDelivery` and `StandardDelivery` is that **`ExpressDelivery` has a delivery fee of 1000 and the estimated delivery date is one day after the processing date**.
 
 **Complete the system using the factory method pattern.**
 
